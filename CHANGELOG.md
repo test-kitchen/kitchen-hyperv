@@ -1,5 +1,12 @@
 # Change Log
 
+## [0.12.2](https://github.com/test-kitchen/kitchen-hyperv/compare/v0.12.1...v0.12.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* allow Test Kitchen 5 ([ffe7b01](https://github.com/test-kitchen/kitchen-hyperv/commit/ffe7b0134d6f3b16ab72ccccb7fae1a10cf75858))
+
 ## [0.12.1](https://github.com/test-kitchen/kitchen-hyperv/compare/v0.12.0...v0.12.1) (2026-08-30)
 
 
