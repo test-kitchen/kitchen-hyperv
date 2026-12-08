@@ -26,6 +26,6 @@ module Kitchen
     # driver, and therefore without loading test-kitchen.
     #
     # @return [String] a frozen semantic version
-    HYPERV_VERSION = "0.12.1"
+    HYPERV_VERSION = "0.12.2"
   end
 end
